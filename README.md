@@ -1,1 +1,3 @@
 MY PYTHON PROJECT. YOU CAN USE THIS TO MAKE YOU OWN SIMILAR PYTHON GAME
+
+press ctrl to crouch from the ghosts
